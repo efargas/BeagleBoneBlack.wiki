@@ -63,9 +63,18 @@
 
 4. Now go to [Eclipse.org](http://www.eclipse.org/downloads) and download **Eclipse IDE for C/C++ Developers Linux 64 Bit edition.**
 
-![https://cloud.githubusercontent.com/assets/9705611/6379568/92aabbf8-bd33-11e4-99f6-bf19eedb3241.png](Eclipse Download)
+    ![eclipse_down](https://cloud.githubusercontent.com/assets/9705611/6379568/92aabbf8-bd33-11e4-99f6-bf19eedb3241.png)  
+Once it has downloaded proceed to extract and install them with the following commands:
+  * Navigate to your download folder or whenever you had downloaded eclipse: `cd /home/ubuntu/Downloads`  
+  * Extract de **eclipse.tar.gz**: `tar -xvf eclipse-cpp-luna-SR1a-linux-gtk-x86_64.tar.gz`
+  * Once finished move it to root directory `mv eclipse ..` and _cd_ it `cd ../eclipse`
+  * Try to run it: `./eclipse &`
+    ![jdk_error](https://cloud.githubusercontent.com/assets/9705611/6380194/26e80948-bd38-11e4-845e-a3f664fdef5e.png)
+  * If you get this popup you haven't have installed Java Virtual Machine, so we proceed to install it. Go to [Java Oracle](http://java.oracle.com) and download the latest Java SE Development Kit 8u31.
+    ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)
+    * Just select **Java Platform (JDK) 8u31**
 
-Once it has downloaded 
+5. hola
 
 
 
