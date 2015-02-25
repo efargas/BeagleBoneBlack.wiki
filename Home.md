@@ -97,7 +97,10 @@ Once it has downloaded proceed to extract and install them with the following co
     Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
     Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
      ```
-  * If all is correct go to eclipse's folder `cd ~/eclipse` ans run it again `./eclipse &`
+  * If all is correct go to eclipse's folder `cd ~/eclipse` ans run it again `./eclipse &`, the program will launch and prompt for a place to store your Workspace folder, set it and OK and Welcome screen will appear.  
+    Create a new C++ project: **File/New/C++ Project**  
+    Give it a name and choose **CROSS GCC** Toolchain
+    ![test_project](https://cloud.githubusercontent.com/assets/9705611/6383466/0f30860e-bd51-11e4-9575-e24af39541fc.png)
 
 5. hola
 
