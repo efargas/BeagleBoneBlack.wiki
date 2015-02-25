@@ -71,9 +71,12 @@ Once it has downloaded proceed to extract and install them with the following co
   * Try to run it: `./eclipse &`
     ![jdk_error](https://cloud.githubusercontent.com/assets/9705611/6380194/26e80948-bd38-11e4-845e-a3f664fdef5e.png)
   * If you get this popup you haven't have installed Java Virtual Machine, so we proceed to install it. Go to [Java Oracle](http://java.oracle.com) and download the latest Java SE Development Kit 8u31.
-    ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)
-    * Just select **Java Platform (JDK) 8u31**
-
+    ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)/usr/java/jdk1.8.0_31/jre/bin
+  * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits. ![javadown](https://cloud.githubusercontent.com/assets/9705611/6380900/81e8f302-bd3d-11e4-9f9f-b732e449fb74.png)
+![agree](https://cloud.githubusercontent.com/assets/9705611/6381003/4c2d12b0-bd3e-11e4-81a4-0e55763eacda.png)
+  * Move to **Download** directory `cd ~/Downloads` and extract the downloaded file `tar zxvf jdk-8u31-linux-x64.tar.gz`.
+  Make a new directory `sudo mkdir /usr/java` and move in the extracted folder `sudo mv jdk1.8.0_31/ /usr/java`.
+  Locate java executable in this path `cd /usr/java/jdk1.8.0_31/jre/bin`
 5. hola
 
 
