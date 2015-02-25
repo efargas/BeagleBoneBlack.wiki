@@ -71,7 +71,7 @@ Once it has downloaded proceed to extract and install them with the following co
   * Try to run it: `./eclipse &`
     ![jdk_error](https://cloud.githubusercontent.com/assets/9705611/6380194/26e80948-bd38-11e4-845e-a3f664fdef5e.png)
   * If you get this popup you haven't have installed Java Virtual Machine, so we proceed to install it. Go to [Java Oracle](http://java.oracle.com) and download the latest Java SE Development Kit 8u31.
-    ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)/usr/java/jdk1.8.0_31/jre/bin
+    ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)
   * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits. ![javadown](https://cloud.githubusercontent.com/assets/9705611/6380900/81e8f302-bd3d-11e4-9f9f-b732e449fb74.png)
 ![agree](https://cloud.githubusercontent.com/assets/9705611/6381003/4c2d12b0-bd3e-11e4-81a4-0e55763eacda.png)
   * Move to **Download** directory `cd ~/Downloads` and extract the downloaded file `tar zxvf jdk-8u31-linux-x64.tar.gz`.
@@ -89,7 +89,7 @@ Once it has downloaded proceed to extract and install them with the following co
      ```        
   * Make it executable `chmod +x  /etc/profile.d/oraclejdk.sh`  
   Done! Those paths will only be recognized after you logout or restart, so if you want to use them right away run `source /etc/profile.d/oraclejdk.sh`.  
-  To verify that the enviornment are set correctly run `java -version`
+  To verify that the environment are set correctly run `java -version`
 
      ```
     ubuntu@ubuntu:/etc/profile.d$ java -version
@@ -97,7 +97,7 @@ Once it has downloaded proceed to extract and install them with the following co
     Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
     Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
      ```
-
+  * If all is correct go to eclipse's folder `cd ~/eclipse` ans run it again `./eclipse &`
 
 5. hola
 
