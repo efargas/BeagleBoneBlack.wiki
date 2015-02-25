@@ -76,7 +76,29 @@ Once it has downloaded proceed to extract and install them with the following co
 ![agree](https://cloud.githubusercontent.com/assets/9705611/6381003/4c2d12b0-bd3e-11e4-81a4-0e55763eacda.png)
   * Move to **Download** directory `cd ~/Downloads` and extract the downloaded file `tar zxvf jdk-8u31-linux-x64.tar.gz`.
   Make a new directory `sudo mkdir /usr/java` and move in the extracted folder `sudo mv jdk1.8.0_31/ /usr/java`.
-  Locate java executable in this path `cd /usr/java/jdk1.8.0_31/jre/bin`
+  Locate java executable in this path `cd /usr/java/jdk1.8.0_31/jre/bin` and check version with `./java -version`
+  * Now we need to set the environment variables to tell the system where to look for the java's executable:  
+  Create a file `sudo nano /etc/profile.d/oraclejdk.sh` with the following content (adapt the paths to reflect the path where you stored your JDK):
+
+    ``` 
+    export J2SDKDIR=/usr/java/jdk1.8.0_31
+    export J2REDIR=/usr/java/jdk1.8.0_31/jre
+    export PATH=$PATH:/usr/java/jdk1.8.0_31/bin:/usr/java/jdk1.8.0_31/db/bin:/usr/java/jdk1.8.0_31/jre/bin
+    export JAVA_HOME=/usr/java/jdk1.8.0_31
+    export DERBY_HOME=/usr/java/jdk1.8.0_31/db
+     ```        
+  * Make it executable `chmod +x  /etc/profile.d/oraclejdk.sh`  
+  Done! Those paths will only be recognized after you logout or restart, so if you want to use them right away run `source /etc/profile.d/oraclejdk.sh`.  
+  To verify that the enviornment are set correctly run `java -version`
+
+     ```
+    ubuntu@ubuntu:/etc/profile.d$ java -version
+    java version "1.8.0_31"
+    Java(TM) SE Runtime Environment (build 1.8.0_31-b13)
+    Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
+     ```
+
+
 5. hola
 
 
