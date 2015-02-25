@@ -1,6 +1,6 @@
 # Welcome to the BeagleBoneBlack wiki!
 ### **C/C++ Cross-Compilation for Embedded Linux using Eclipse (Luna), CDT, RSE & Remote Debug on Ubuntu 14.04**
-1. we need to install **build-essential**. In a terminal with root permissions execute this commands:
+1. First we need to install the development tools **build-essential**. In a terminal with root permissions execute this commands:
     * `sudo apt-get update` 
     * `sudo apt-get install build-essential`
 
@@ -34,8 +34,7 @@
     ¿Desea continuar? [S/n]
     ```  
 
-3. Move to **/usr/bin** directory `cd /usr/bin` and search for gcc compiler `ls arm*`. At this point we will make a symbolinc to the compiler looking  for easy futures upgrades:  
- 
+3. Move to **/usr/bin** directory `cd /usr/bin` and search for gcc compiler `ls arm*`. At this point we will make a symbolic link to the compiler. This will be usefulf for future gcc upgrades or keeping multiple versions of the compilers:   
 
         ubuntu@ubuntu:~$ cd /usr/bin/
         ubuntu@ubuntu:/usr/bin$ ls arm*
@@ -56,33 +55,17 @@
         [sudo] password for ubuntu: 
         ubuntu@ubuntu:/usr/bin$ ll arm*
         -rwxr-xr-x 1 root root   10456 feb 19  2014 arm2hpdl*
-        lrwxrwxrwx 1 root root      27 feb 25 03:39 arm-linux-gnueabihf -> arm-linux-gnueabihf-gcc-4.7*
-        -rwxr-xr-x 1 root root   27720 feb 26  2014 arm-linux-gnueabihf-addr2line*
-        -rwxr-xr-x 2 root root   60456 feb 26  2014 arm-linux-gnueabihf-ar*
-        -rwxr-xr-x 2 root root  633856 feb 26  2014 arm-linux-gnueabihf-as*
-        -rwxr-xr-x 1 root root   27200 feb 26  2014 arm-linux-gnueabihf-c++filt*
-        -rwxr-xr-x 1 root root  562424 feb 26  2014 arm-linux-gnueabihf-cpp-4.7*
-        -rwxr-xr-x 1 root root 2818200 feb 26  2014 arm-linux-gnueabihf-dwp*
-        -rwxr-xr-x 1 root root   31504 feb 26  2014 arm-linux-gnueabihf-elfedit*
-        -rwxr-xr-x 1 root root  566520 feb 26  2014 arm-linux-gnueabihf-g++-4.7*
-        -rwxr-xr-x 1 root root  562424 feb 26  2014 arm-linux-gnueabihf-gcc-4.7*
-        -rwxr-xr-x 1 root root   26952 feb 26  2014 arm-linux-gnueabihf-gcc-ar-4.7*
-        -rwxr-xr-x 1 root root   26952 feb 26  2014 arm-linux-gnueabihf-gcc-nm-4.7*
-        -rwxr-xr-x 1 root root   26952 feb 26  2014 arm-linux-gnueabihf-gcc-ranlib-4.7*
-        -rwxr-xr-x 1 root root  215760 feb 26  2014 arm-linux-gnueabihf-gcov-4.7*
-        -rwxr-xr-x 1 root root   98536 feb 26  2014 arm-linux-gnueabihf-gprof*
-        -rwxr-xr-x 4 root root  525584 feb 26  2014 arm-linux-gnueabihf-ld*
-        -rwxr-xr-x 4 root root  525584 feb 26  2014 arm-linux-gnueabihf-ld.bfd*
-        -rwxr-xr-x 2 root root 3977952 feb 26  2014 arm-linux-gnueabihf-ld.gold*
-        -rwxr-xr-x 2 root root   40728 feb 26  2014 arm-linux-gnueabihf-nm*
-        -rwxr-xr-x 2 root root  220144 feb 26  2014 arm-linux-gnueabihf-objcopy*
-        -rwxr-xr-x 2 root root  339336 feb 26  2014 arm-linux-gnueabihf-objdump*
-        -rwxr-xr-x 2 root root   60456 feb 26  2014 arm-linux-gnueabihf-ranlib*
-        -rwxr-xr-x 1 root root  426736 feb 26  2014 arm-linux-gnueabihf-readelf*  
-        -rwxr-xr-x 1 root root   27560 feb 26  2014 arm-linux-gnueabihf-size*  
-        -rwxr-xr-x 1 root root   27584 feb 26  2014 arm-linux-gnueabihf-strings*  
-        -rwxr-xr-x 2 root root  220152 feb 26  2014 arm-linux-gnueabihf-strip*  
+        lrwxrwxrwx 1 root root      27 feb 25 03:39 arm-linux-gnueabihf -> arm-linux-gnueabihf-gcc-4.7
+        -
+        -
+        -
         ubuntu@ubuntu:/usr/bin$  
+
+4. Now go to [Eclipse.org](http://www.eclipse.org/downloads) and download **Eclipse IDE for C/C++ Developers Linux 64 Bit edition.**
+
+![https://cloud.githubusercontent.com/assets/9705611/6379568/92aabbf8-bd33-11e4-99f6-bf19eedb3241.png](Eclipse Download)
+
+Once it has downloaded 
 
 
 
