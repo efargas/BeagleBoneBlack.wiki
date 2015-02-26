@@ -200,8 +200,11 @@ Once it has downloaded proceed to extract and install them with the following co
   
   * Now move to Eclipse Again and open a terminal to the BeagleBone and make a direcory where we will deploy the binaries `mkdir ~/Test`.  
   Open project **Properties**, under **C/C++ Build** choose **Settings** -> on the other side click on **Build Steps** tab and look for **Post-build steps Command** and write: `scp testARM ubuntu@192.168.7.2:/home/ubuntu/Test`.  
-  Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary.  
-
+  
+    ![deploy](https://cloud.githubusercontent.com/assets/9705611/6399344/0d353722-bdf2-11e4-9c30-6a8ae452a804.png)  
+  
+  * Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary.  
+  
      ```
     ubuntu@arm:~$ mkdir ~/Test
     ubuntu@arm:~$ ls ~/Test
