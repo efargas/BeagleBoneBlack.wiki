@@ -218,6 +218,6 @@ Once it has downloaded proceed to extract and install them with the following co
      ```  
 
 ### 6. Time to setup a Remote Debuger.  
-  * First to install on beaglebone gdbserver: `sudo apt-get update && sudo apt-get install gdbserver`.  
-  On host machine install gdb-multiarch: `sudo apt-get update && sudo apt-get install gdb-multiarch`.  
-  When finish go to your eclipse project directory and create a file called .gdbinit `nano .gdbinit` and write on it `set architecture arm` and save file.
+  * First to install on beaglebone **gdbserver**: `sudo apt-get update && sudo apt-get install gdbserver`.  
+  On host machine install **gdb-multiarch**: `sudo apt-get update && sudo apt-get install gdb-multiarch`.  
+  When finish go to your eclipse project directory and create a file called **.gdbinit**: `nano .gdbinit` and write on it `set architecture arm` and save file.
