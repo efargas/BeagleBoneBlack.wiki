@@ -103,7 +103,7 @@ Once it has downloaded proceed to extract and install them with the following co
     ![test_project](https://cloud.githubusercontent.com/assets/9705611/6383466/0f30860e-bd51-11e4-9575-e24af39541fc.png)
   Till Next until Configuration of Cross GCC path and prefix;  
   On prefix input put: **arm-linux-gnueabihf-**  
-  On path input put: **/usr/bin** 
+  On path input put: **/usr/bin** and click on Finish to create the project.
     ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)
 
 
