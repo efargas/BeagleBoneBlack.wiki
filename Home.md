@@ -113,7 +113,20 @@ Once it has downloaded proceed to extract and install them with the following co
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
   On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
   On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> `Remote Site Explorer User Action` and click Next, Next, Accept the agreements and Finnish.  
-     ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)
+     ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)  
+  You will be propmt to setart Eclipse once finished install RSE, Restart it.  
+  Now go to `Window/Show View/Other` and open `Remote Systems` folder, check `Remote Systems` and press OK.  
+     ![rse2](https://cloud.githubusercontent.com/assets/9705611/6384610/32e113f8-bd5f-11e4-8ce8-db39ce20022b.png)  
+  Attach the Remote System tab on the left panel, right click on the blank area and choose `New/Connection`  
+  Select Linux from the list and Next.  
+  On Parent profile appears own machine name: `ubuntu-virtual-machine`  
+  On Host name put the IP Address of Beaglebone: `192.168.7.2`  
+  On Connection name: `BeagleBone Black` and Next  
+    ![res3](https://cloud.githubusercontent.com/assets/9705611/6384714/7ed98942-bd60-11e4-802c-6f33d81a5ae8.png)  
+  On the next screen select from the left checkboxes the on that says `ssh.files` and Next  
+  Check aigain from the left the one that says `prcesses.shell.linux` and Next  
+  
+
 
 
 
