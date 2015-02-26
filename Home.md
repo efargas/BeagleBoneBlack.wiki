@@ -183,6 +183,7 @@ Once it has downloaded proceed to extract and install them with the following co
   * Next `ssh-add` and `ssh ubuntu@192.168.7.2` , no need to login due the added key.
   And now we will be able to connect, try `uname -a` to see if you have login succesfully.   
      ```
+    ubuntu@ubuntu:~$ ssh-add
     Identity added: /home/ubuntu/.ssh/id_rsa (/home/ubuntu/.ssh/id_rsa)
     ubuntu@ubuntu:~$ ssh ubuntu@192.168.7.2
     Welcome to Ubuntu 14.04.1 LTS (GNU/Linux 3.8.13-bone56 armv7l)
@@ -191,5 +192,20 @@ Once it has downloaded proceed to extract and install them with the following co
     Last login: Thu Feb 26 18:46:17 2015 from 192.168.7.1
     ubuntu@arm:~$ uname -a
     Linux arm 3.8.13-bone56 #1 SMP Thu Jun 5 03:28:17 UTC 2014 armv7l armv7l armv7l GNU/Linux
-    ubuntu@arm:~$ 
+    ubuntu@arm:~$ exit
+    logout
+    Connection to 192.168.7.2 closed.
+    ubuntu@ubuntu:~$ 
+     ```  
+  
+  * Now move to Eclipse Again and open a terminal to the BeagleBone and make a direcory where we will deploy the binaries `mkdir ~/Test`.  
+  Open project **Properties**, under **C/C++ Build** choose **Settings** -> on the other side click on **Build Steps** tab and look for **Post-build steps Command** and write: `scp testARM ubuntu@192.168.7.2:/home/ubuntu/Test`.  
+  Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary.  
+
      ```
+    ubuntu@arm:~$ mkdir ~/Test
+    ubuntu@arm:~$ ls ~/Test
+    ubuntu@arm:~$  //After Build//
+    ubuntu@arm:~$ ls ~/Test
+     testaARM
+     ```  
