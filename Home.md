@@ -216,8 +216,15 @@ Once it has downloaded proceed to extract and install them with the following co
     !!!Hello World!!!
     ubuntu@arm:~/Test$ 
      ```  
-
-### 6. Time to setup a Remote Debuger.  
+  
+6. Time to setup a Remote Debuger.
   * First to install on beaglebone **gdbserver**: `sudo apt-get update && sudo apt-get install gdbserver`.  
   On host machine install **gdb-multiarch**: `sudo apt-get update && sudo apt-get install gdb-multiarch`.  
-  When finish go to your eclipse project directory and create a file called **.gdbinit**: `nano .gdbinit` and write on it `set architecture arm` and save file.
+  When finish go to your eclipse project directory and create a file called **.gdbinit**: `nano .gdbinit` and write on it `set architecture arm` and save file.  
+  
+  * Now enter on **Debug Configurations** on Eclipse an double click on **C/C++ Remote Aplication**.  
+  In **Debugger** tab **GDB debugger** put the path to **gdb-multiarch**: `/usr/bin/gdb-multiarch`.  
+  And in **GDB command file** the path to the **.gdbinit** file: `/home/ubuntu/workspace/testaARM/.gdbinit`.  
+    ![debug](https://cloud.githubusercontent.com/assets/9705611/6400614/63b37e1c-bdfa-11e4-881e-125fc4044928.png)  
+  
+
