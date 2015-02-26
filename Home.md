@@ -180,7 +180,8 @@ Once it has downloaded proceed to extract and install them with the following co
     and check to make sure that only the key(s) you wanted were added.
      ```  
 
-  * Next `ssh-add`  
+  * Next `ssh-add` and `ssh ubuntu@192.168.7.2` , no need to login due the added key.
+  And now we will be able to connect, try `uname -a` to see if you have login succesfully.   
      ```
     Identity added: /home/ubuntu/.ssh/id_rsa (/home/ubuntu/.ssh/id_rsa)
     ubuntu@ubuntu:~$ ssh ubuntu@192.168.7.2
