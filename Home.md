@@ -203,7 +203,7 @@ Once it has downloaded proceed to extract and install them with the following co
   
     ![deploy](https://cloud.githubusercontent.com/assets/9705611/6399344/0d353722-bdf2-11e4-9c30-6a8ae452a804.png)  
   
-  * Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary.  
+  * Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary and run it.  
   
      ```
     ubuntu@arm:~$ mkdir ~/Test
@@ -211,4 +211,12 @@ Once it has downloaded proceed to extract and install them with the following co
     ubuntu@arm:~$  //After Build//
     ubuntu@arm:~$ ls ~/Test
      testaARM
+    ubuntu@arm:~$ cd Test/
+    ubuntu@arm:~/Test$ ./testaARM 
+    !!!Hello World!!!
+    ubuntu@arm:~/Test$ 
      ```  
+
+### 6. Time to setup a Remote Debuger.  
+  * First to install on beaglebone gdbserver: `sudo apt-get update && sudo apt-get install gdbserver`.  
+  On host machine install gdb-multiarch: `sudo apt-get update && sudo apt-get install gdb-multiarch`.
