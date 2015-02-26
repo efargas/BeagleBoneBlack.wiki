@@ -103,12 +103,13 @@ Once it has downloaded proceed to extract and install them with the following co
     Create a new C++ project: `File/New/C++ Project `  
     Give it a name `testARM`, choose `Hello World C++ Project` and `Cross GCC` Toolchain.  
     ![projectt](https://cloud.githubusercontent.com/assets/9705611/6383858/74492cc2-bd55-11e4-945e-8094b411efb7.png)  
-  * Till Next until Configuration of Cross GCC path and prefix. 
+  * Till Next until Configuration of Cross GCC path and prefix.  
   On Cross compiler prefix input put: `arm-linux-gnueabihf-`  
   On Cros compiler path input put: `/usr/bin` and click on Finish to create the project.
     ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)  
   * Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.
-    ![exampleprograma](https://cloud.githubusercontent.com/assets/9705611/6384311/227bcc50-bd5b-11e4-9675-fb43e8b8ff79.png)
+    ![exampleprograma](https://cloud.githubusercontent.com/assets/9705611/6384311/227bcc50-bd5b-11e4-9675-fb43e8b8ff79.png)  
+  No way to run the progrma becouse its targeted to run arm arch device.
 
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
   * On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
