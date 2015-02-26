@@ -121,10 +121,13 @@ Once it has downloaded proceed to extract and install them with the following co
   Select Linux from the list and Next.  
   On Parent profile appears own machine name: `ubuntu-virtual-machine`  
   On Host name put the IP Address of Beaglebone: `192.168.7.2`  
-  On Connection name: `BeagleBone Black` and Next  
+  On Connection name: `BeagleBone Black` and Next.  
     ![res3](https://cloud.githubusercontent.com/assets/9705611/6384714/7ed98942-bd60-11e4-802c-6f33d81a5ae8.png)  
-  On the next screen select from the left checkboxes the on that says `ssh.files` and Next  
-  Check aigain from the left the one that says `prcesses.shell.linux` and Next  
+  Select from the left checkboxes the one that says `ssh.files` and Next.  
+  Check aigain from the left the one that says `prcesses.shell.linux` and Next.  
+  And now check `ssh.shells` Next and finally must be selected by default `ssh.terminals`, Finish.  
+    ![connection](https://cloud.githubusercontent.com/assets/9705611/6384802/f1f8fb50-bd61-11e4-8d07-2933fb37423f.png)  
+
   
 
 
