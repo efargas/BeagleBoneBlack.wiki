@@ -113,7 +113,7 @@ Once it has downloaded proceed to extract and install them with the following co
 
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
   * On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
-  On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> `Remote Site Explorer User Action` and click Next, Next, Accept the agreements and Finnish.  
+  On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> **Remote Site Explorer User Action** and click Next, Next, Accept the agreements and Finnish.  
      ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)  
   * You will be propmt to setart Eclipse once finished install RSE, Restart it.  
   Now go to `Window/Show View/Other` and open `Remote Systems` folder, check `Remote Systems` and press OK.  
@@ -127,18 +127,68 @@ Once it has downloaded proceed to extract and install them with the following co
   * Select from the left checkboxes the one that says `ssh.files` and Next.  
   Check aigain from the left the one that says `prcesses.shell.linux` and Next.  
   And now check `ssh.shells` Next and finally must be selected by default `ssh.terminals`, Finish.  
-    ![connection](https://cloud.githubusercontent.com/assets/9705611/6384802/f1f8fb50-bd61-11e4-8d07-2933fb37423f.png)  
-  * Select BeagleBone Black connection from the left panel, right click and **Connect**.  
-  Now enter your BB credentials and Accept everything, and Done, you can now see your folders and files from sftp folder tree on the left side.  
-    
-
   
+    ![connection](https://cloud.githubusercontent.com/assets/9705611/6384802/f1f8fb50-bd61-11e4-8d07-2933fb37423f.png)  
+  
+  * Select BeagleBone Black connection from the left panel, right click and **Connect**.  
+    ![connect](https://cloud.githubusercontent.com/assets/9705611/6397589/0e2d6764-bde6-11e4-8ace-d87b8814a418.png)  
+  
+  * Now enter your BB credentials and Accept everything, and Done, you can now see your folders and files from sftp folder tree on the left side.  
+  You can easily drag and drop files and folders from local to BeableBone.  
+    ![connected](https://cloud.githubusercontent.com/assets/9705611/6397634/60404080-bde6-11e4-97e7-f4cf40370798.png)  
+  
+  * If right clink on Ssh Terminals under BeagleBone Black Connection and click on launch terminal, a terminal tab will be opened. Now you can do anything without leave Eclipse IDE.  
+    ![terminal2](https://cloud.githubusercontent.com/assets/9705611/6397876/20df6efa-bde8-11e4-9c0a-f8a7e1b005ef.png)  
+  
+  * Next Step open a linux terminal in your host machine and generate rsa ssh-key, we need id to deploy and run binaries directly to the beaglebone, no need to manually copy files. 
+  Type in a terminal `ssh-keygen`.  
 
+     ```
+    ubuntu@ubuntu:~$ ssh-keygen
+    Generating public/private rsa key pair.
+    Enter file in which to save the key (/home/ubuntu/.ssh/id_rsa): 
+    Enter passphrase (empty for no passphrase): 
+    Enter same passphrase again: 
+    Your identification has been saved in /home/ubuntu/.ssh/id_rsa.
+    Your public key has been saved in /home/ubuntu/.ssh/id_rsa.pub.
+    The key fingerprint is:
+    64:5d:3a:ae:db:4c:5c:ed:6c:d6:db:98:9f:25:d1:ef ubuntu@ubuntu
+    The key's randomart image is:
+    +--[ RSA 2048]----+
+    |            .    |
+    |         . o     |
+    |        o +      |
+    |       o . . . . |
+    |        S . . o .|
+    |         o . o o.|
+    |        . o   * +|
+    |         =   o ==|
+    |        . o   o+E|
+    +-----------------+
+     ```  
+  * Type `ssh-copy-id ubuntu@192.168.7.2`  
 
+     ```
+    ubuntu@ubuntu-virtual-machine:~$ ssh-copy-id ubuntu@192.168.7.2
+    /usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
+    /usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
+    ubuntu@192.168.7.2's password: 
 
+    Number of key(s) added: 1
 
+    Now try logging into the machine, with:   "ssh 'ubuntu@192.168.7.2'"
+    and check to make sure that only the key(s) you wanted were added.
+     ```  
 
- 
+  * Next `ssh-add`  
+     ```
+    Identity added: /home/ubuntu/.ssh/id_rsa (/home/ubuntu/.ssh/id_rsa)
+    ubuntu@ubuntu:~$ ssh ubuntu@192.168.7.2
+    Welcome to Ubuntu 14.04.1 LTS (GNU/Linux 3.8.13-bone56 armv7l)
 
-
-
+     * Documentation:  https://help.ubuntu.com/
+    Last login: Thu Feb 26 18:46:17 2015 from 192.168.7.1
+    ubuntu@arm:~$ uname -a
+    Linux arm 3.8.13-bone56 #1 SMP Thu Jun 5 03:28:17 UTC 2014 armv7l armv7l armv7l GNU/Linux
+    ubuntu@arm:~$ 
+     ```
