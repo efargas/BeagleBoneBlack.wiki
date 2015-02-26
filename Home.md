@@ -103,30 +103,33 @@ Once it has downloaded proceed to extract and install them with the following co
     Create a new C++ project: `File/New/C++ Project `  
     Give it a name `testARM`, choose `Hello World C++ Project` and `Cross GCC` Toolchain.  
     ![projectt](https://cloud.githubusercontent.com/assets/9705611/6383858/74492cc2-bd55-11e4-945e-8094b411efb7.png)  
-  Till Next until Configuration of Cross GCC path and prefix;  
+  * Till Next until Configuration of Cross GCC path and prefix. 
   On Cross compiler prefix input put: `arm-linux-gnueabihf-`  
   On Cros compiler path input put: `/usr/bin` and click on Finish to create the project.
     ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)  
-  Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.
+  * Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.
     ![exampleprograma](https://cloud.githubusercontent.com/assets/9705611/6384311/227bcc50-bd5b-11e4-9675-fb43e8b8ff79.png)
 
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
-  On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
+  * On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
   On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> `Remote Site Explorer User Action` and click Next, Next, Accept the agreements and Finnish.  
      ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)  
-  You will be propmt to setart Eclipse once finished install RSE, Restart it.  
+  * You will be propmt to setart Eclipse once finished install RSE, Restart it.  
   Now go to `Window/Show View/Other` and open `Remote Systems` folder, check `Remote Systems` and press OK.  
      ![rse2](https://cloud.githubusercontent.com/assets/9705611/6384610/32e113f8-bd5f-11e4-8ce8-db39ce20022b.png)  
-  Attach the Remote System tab on the left panel, right click on the blank area and choose `New/Connection`  
+  * Attach the Remote System tab on the left panel, right click on the blank area and choose `New/Connection`  
   Select Linux from the list and Next.  
   On Parent profile appears own machine name: `ubuntu-virtual-machine`  
   On Host name put the IP Address of Beaglebone: `192.168.7.2`  
   On Connection name: `BeagleBone Black` and Next.  
     ![res3](https://cloud.githubusercontent.com/assets/9705611/6384714/7ed98942-bd60-11e4-802c-6f33d81a5ae8.png)  
-  Select from the left checkboxes the one that says `ssh.files` and Next.  
+  * Select from the left checkboxes the one that says `ssh.files` and Next.  
   Check aigain from the left the one that says `prcesses.shell.linux` and Next.  
   And now check `ssh.shells` Next and finally must be selected by default `ssh.terminals`, Finish.  
     ![connection](https://cloud.githubusercontent.com/assets/9705611/6384802/f1f8fb50-bd61-11e4-8d07-2933fb37423f.png)  
+  * Select BeagleBone Black connection from the left panel, right click and **Connect**.  
+  Now enter your BB credentials and Accept everything, and Done, you can now see your folders and files from sftp folder tree on the left side.  
+    
 
   
 
