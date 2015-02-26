@@ -34,7 +34,7 @@
     ¿Desea continuar? [S/n]
     ```  
 
-3. Move to **/usr/bin** directory `cd /usr/bin` and search for gcc compiler `ls arm*`. At this point we will make a symbolic link to the compiler. This will be usefulf for future gcc upgrades or keeping multiple versions of the compilers:   
+3. Move to **/usr/bin** directory `cd /usr/bin` and search for gcc compiler `ls arm*`. At this point we will make a symbolic link to the compilers. This will be usefulf for future gcc upgrades or keeping multiple versions of the compilers:   
 
         ubuntu@ubuntu:~$ cd /usr/bin/
         ubuntu@ubuntu:/usr/bin$ ls arm*
@@ -51,11 +51,13 @@
         arm-linux-gnueabihf-gcc-ar-4.7      arm-linux-gnueabihf-size
         arm-linux-gnueabihf-gcc-nm-4.7      arm-linux-gnueabihf-strings
         arm-linux-gnueabihf-gcc-ranlib-4.7  arm-linux-gnueabihf-strip
-        ubuntu@ubuntu:/usr/bin$ sudo ln -s arm-linux-gnueabihf-gcc-4.7 arm-linux-gnueabihf
+        ubuntu@ubuntu:/usr/bin$ sudo ln -s arm-linux-gnueabihf-gcc-4.7 arm-linux-gnueabihf-gcc  
         [sudo] password for ubuntu: 
+        ubuntu@ubuntu:/usr/bin$ sudo ln -s arm-linux-gnueabihf-g++-4.7 arm-linux-gnueabihf-g++  
         ubuntu@ubuntu:/usr/bin$ ll arm*
         -rwxr-xr-x 1 root root   10456 feb 19  2014 arm2hpdl*
-        lrwxrwxrwx 1 root root      27 feb 25 03:39 arm-linux-gnueabihf -> arm-linux-gnueabihf-gcc-4.7
+        lrwxrwxrwx 1 root root      27 feb 26 01:46 arm-linux-gnueabihf-g++ -> arm-linux-gnueabihf-g++-4.7*
+        ubuntu@ubuntu:/usr/bin$ sudo ln -s arm-linux-gnueabihf-gcc-4.7 arm-linux-gnueabihf-gcc
         -
         -
         -
@@ -98,21 +100,25 @@ Once it has downloaded proceed to extract and install them with the following co
     Java HotSpot(TM) 64-Bit Server VM (build 25.31-b07, mixed mode)
      ```
   * If all is correct go to eclipse's folder `cd ~/eclipse` ans run it again `./eclipse &`, the program will launch and prompt for a place to store your Workspace folder, set it and OK and Welcome screen will appear.  
-    Create a new C++ project: **File/New/C++ Project**  
-    Give it a name and choose **CROSS GCC** Toolchain
-    ![test_project](https://cloud.githubusercontent.com/assets/9705611/6383466/0f30860e-bd51-11e4-9575-e24af39541fc.png)
+    Create a new C++ project: `File/New/C++ Project `  
+    Give it a name `testARM`, choose `Hello World C++ Project` and `Cross GCC` Toolchain.  
+    ![projectt](https://cloud.githubusercontent.com/assets/9705611/6383858/74492cc2-bd55-11e4-945e-8094b411efb7.png)  
   Till Next until Configuration of Cross GCC path and prefix;  
-  On prefix input put: **arm-linux-gnueabihf-**  
-  On path input put: **/usr/bin** and click on Finish to create the project.
-    ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)
+  On Cross compiler prefix input put: `arm-linux-gnueabihf-`  
+  On Cros compiler path input put: `/usr/bin` and click on Finish to create the project.
+    ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)  
+  Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.
+    ![exampleprograma](https://cloud.githubusercontent.com/assets/9705611/6384311/227bcc50-bd5b-11e4-9675-fb43e8b8ff79.png)
+
+5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
+  On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
+  On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> `Remote Site Explorer User Action` and click Next, Next, Accept the agreements and Finnish.  
+     ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)
 
 
 
-5. hola
 
-
-
-
+ 
 
 
 
