@@ -226,5 +226,6 @@ Once it has downloaded proceed to extract and install them with the following co
   In **Debugger** tab **GDB debugger** put the path to **gdb-multiarch**: `/usr/bin/gdb-multiarch`.  
   And in **GDB command file** the path to the **.gdbinit** file: `/home/ubuntu/workspace/testaARM/.gdbinit`.  
     ![debug](https://cloud.githubusercontent.com/assets/9705611/6400614/63b37e1c-bdfa-11e4-881e-125fc4044928.png)  
-  
+  On **GDB server settings** tab can configure the port of gdbserver.  
+
 
