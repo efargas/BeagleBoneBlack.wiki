@@ -5,7 +5,7 @@
     * `sudo apt-get install build-essential`
 
 2. Install Cross-compilng Toolchain for arm  **arm-linux-gnueabihf**:
-    * `sudo apt-get install libc6-dev-armhf-cross binutils-arm-linux-gnueabihf linux-libc-dev-armhf-cross libstdc++6-arm libstdc++6-arm64-cross  libstdc++6-armel-cross  libstdc++6-armhf-cross`    
+    * `sudo apt-get install libc6-dev-armhf-cross binutils-arm-linux-gnueabihf linux-libc-dev-armhf-cross libstdc++6-armhf-cross libstdc++6-arm64-cross  libstdc++6-armel-cross  libstdc++6-armhf-cross`    
 
 
     ```  
