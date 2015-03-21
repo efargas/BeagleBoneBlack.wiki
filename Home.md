@@ -66,7 +66,7 @@
 4. Now go to [Eclipse.org](http://www.eclipse.org/downloads) and download **Eclipse IDE for C/C++ Developers Linux 64 Bit edition.**
 
     ![eclipse_down](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/1.png)  
-    ![eclipse_down](https://cloud.githubusercontent.com/assets/9705611/6379568/92aabbf8-bd33-11e4-99f6-bf19eedb3241.png)
+
 Once it has downloaded proceed to extract and install them with the following commands:
   * Navigate to your download folder or whenever you had downloaded eclipse: `cd /home/ubuntu/Downloads`  
   * Extract de **eclipse.tar.gz**: `tar -xvf eclipse-cpp-luna-SR1a-linux-gtk-x86_64.tar.gz`
