@@ -71,8 +71,8 @@ Once it has downloaded proceed to extract and install them with the following co
   * Navigate to your download folder or whenever you had downloaded eclipse: `cd /home/ubuntu/Downloads`  
   * Extract de **eclipse.tar.gz**: `tar -xvf eclipse-cpp-luna-SR1a-linux-gtk-x86_64.tar.gz`
   * Once finished move it to root directory `mv eclipse ..` and _cd_ it `cd ../eclipse`
-  * Try to run it: `./eclipse &`
-    ![jdk_error](https://cloud.githubusercontent.com/assets/9705611/6380194/26e80948-bd38-11e4-845e-a3f664fdef5e.png)
+  * Try to run it: `./eclipse &`  
+    ![jdk_error](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/2.png)  
   * If you get this popup you haven't have installed Java Virtual Machine, so we proceed to install it. Go to [Java Oracle](http://java.oracle.com) and download the latest Java SE Development Kit 8u31.
     ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)
   * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits. ![javadown](https://cloud.githubusercontent.com/assets/9705611/6380900/81e8f302-bd3d-11e4-9f9f-b732e449fb74.png)
@@ -228,5 +228,4 @@ Once it has downloaded proceed to extract and install them with the following co
   And in **GDB command file** the path to the **.gdbinit** file: `/home/ubuntu/workspace/testaARM/.gdbinit`.  
     ![debug](https://cloud.githubusercontent.com/assets/9705611/6400614/63b37e1c-bdfa-11e4-881e-125fc4044928.png)  
   On **GDB server settings** tab can configure the port of gdbserver.  
-
 
