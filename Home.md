@@ -72,7 +72,9 @@ Once it has downloaded proceed to extract and install them with the following co
   * Extract de **eclipse.tar.gz**: `tar -xvf eclipse-cpp-luna-SR1a-linux-gtk-x86_64.tar.gz`
   * Once finished move it to root directory `mv eclipse ..` and _cd_ it `cd ../eclipse`
   * Try to run it: `./eclipse &`  
+  
     ![jdk_error](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/2.png)  
+  
   * If you get this popup you haven't have installed Java Virtual Machine, so we proceed to install it. Go to [Java Oracle](http://java.oracle.com) and download the latest Java SE Development Kit 8u31.
     ![javajvm](https://cloud.githubusercontent.com/assets/9705611/6380549/bb441468-bd3a-11e4-9890-f934c71a9bf3.png)
   * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits. ![javadown](https://cloud.githubusercontent.com/assets/9705611/6380900/81e8f302-bd3d-11e4-9f9f-b732e449fb74.png)
