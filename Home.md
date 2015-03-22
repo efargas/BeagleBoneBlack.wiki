@@ -131,7 +131,7 @@ Once it has downloaded proceed to extract and install them with the following co
   
      ![rse](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/9.png)  
   
-  * You will be propmt to setart Eclipse once finished install RSE, Restart it.  
+  * You will be propmt to restart Eclipse once finished install RSE, Restart it.  
   Now go to `Window/Show View/Other` and open `Remote Systems` folder, check `Remote Systems` and press OK.  
   
      ![rse2](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/10.png)  
