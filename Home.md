@@ -79,8 +79,12 @@ Once it has downloaded proceed to extract and install them with the following co
   
     ![javajvm](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/3.png)  
   
-  * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits. ![javadown](https://cloud.githubusercontent.com/assets/9705611/6380900/81e8f302-bd3d-11e4-9f9f-b732e449fb74.png)
-![agree](https://cloud.githubusercontent.com/assets/9705611/6381003/4c2d12b0-bd3e-11e4-81a4-0e55763eacda.png)
+  * Just select **Java Platform (JDK) 8u31,** next accept the agreement and download for linux 64 bits.  
+  
+![javadown](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/4.png)  
+  
+![agree](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/5.png)  
+  
   * Move to **Download** directory `cd ~/Downloads` and extract the downloaded file `tar zxvf jdk-8u31-linux-x64.tar.gz`.
   Make a new directory `sudo mkdir /usr/java` and move in the extracted folder `sudo mv jdk1.8.0_31/ /usr/java`.
   Locate java executable in this path `cd /usr/java/jdk1.8.0_31/jre/bin` and check version with `./java -version`
@@ -107,13 +111,18 @@ Once it has downloaded proceed to extract and install them with the following co
   * If all is correct go to eclipse's folder `cd ~/eclipse` ans run it again `./eclipse &`, the program will launch and prompt for a place to store your Workspace folder, set it and OK and Welcome screen will appear.  
     Create a new C++ project: `File/New/C++ Project `  
     Give it a name `testARM`, choose `Hello World C++ Project` and `Cross GCC` Toolchain.  
-    ![projectt](https://cloud.githubusercontent.com/assets/9705611/6383858/74492cc2-bd55-11e4-945e-8094b411efb7.png)  
+  
+    ![projectt](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/6.png)  
+  
   * Till Next until Configuration of Cross GCC path and prefix.  
   On Cross compiler prefix input put: `arm-linux-gnueabihf-`  
-  On Cros compiler path input put: `/usr/bin` and click on Finish to create the project.
-    ![project](https://cloud.githubusercontent.com/assets/9705611/6383746/4e3dfbb2-bd54-11e4-97f2-ca9243c08138.png)  
-  * Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.
-    ![exampleprograma](https://cloud.githubusercontent.com/assets/9705611/6384311/227bcc50-bd5b-11e4-9675-fb43e8b8ff79.png)  
+  On Cros compiler path input put: `/usr/bin` and click on Finish to create the project.  
+  
+    ![project](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/7.png)  
+  
+  * Now click on Run to compile and see if there are warnings or errors on Problems tab under the code.  
+  
+    ![exampleprograma](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/8.png)  
   No way to run the progrma becouse its targeted to run arm arch device.
 
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
@@ -232,4 +241,3 @@ Once it has downloaded proceed to extract and install them with the following co
   And in **GDB command file** the path to the **.gdbinit** file: `/home/ubuntu/workspace/testaARM/.gdbinit`.  
     ![debug](https://cloud.githubusercontent.com/assets/9705611/6400614/63b37e1c-bdfa-11e4-881e-125fc4044928.png)  
   On **GDB server settings** tab can configure the port of gdbserver.  
-
