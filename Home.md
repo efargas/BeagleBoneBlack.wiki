@@ -124,35 +124,44 @@ Once it has downloaded proceed to extract and install them with the following co
   
     ![exampleprograma](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/8.png)  
   No way to run the progrma becouse its targeted to run arm arch device.
-
+  
 5. The next goal will be install the Remote Site Explorer (RSE) tool, so go to:  `Help/Install New Software`.  
   * On Work with dropdown list select: `Luna - http://download.eclipse.org/releases/luna`  
   On Find input type: `remote` and will filter and show packages in the list below, select from **General Purpose Tools** -> **Remote Site Explorer User Action** and click Next, Next, Accept the agreements and Finnish.  
-     ![rse](https://cloud.githubusercontent.com/assets/9705611/6384495/9bb4f824-bd5d-11e4-80e0-0b5631235bc4.png)  
+  
+     ![rse](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/9.png)  
+  
   * You will be propmt to setart Eclipse once finished install RSE, Restart it.  
   Now go to `Window/Show View/Other` and open `Remote Systems` folder, check `Remote Systems` and press OK.  
-     ![rse2](https://cloud.githubusercontent.com/assets/9705611/6384610/32e113f8-bd5f-11e4-8ce8-db39ce20022b.png)  
+  
+     ![rse2](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/10.png)  
+  
   * Attach the Remote System tab on the left panel, right click on the blank area and choose `New/Connection`  
   Select Linux from the list and Next.  
   On Parent profile appears own machine name: `ubuntu-virtual-machine`  
   On Host name put the IP Address of Beaglebone: `192.168.7.2`  
   On Connection name: `BeagleBone Black` and Next.  
-    ![res3](https://cloud.githubusercontent.com/assets/9705611/6384714/7ed98942-bd60-11e4-802c-6f33d81a5ae8.png)  
+  
+    ![res3](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/11.png)  
+  
   * Select from the left checkboxes the one that says `ssh.files` and Next.  
   Check aigain from the left the one that says `prcesses.shell.linux` and Next.  
   And now check `ssh.shells` Next and finally must be selected by default `ssh.terminals`, Finish.  
   
-    ![connection](https://cloud.githubusercontent.com/assets/9705611/6384802/f1f8fb50-bd61-11e4-8d07-2933fb37423f.png)  
+    ![connection](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/12.png)  
   
   * Select BeagleBone Black connection from the left panel, right click and **Connect**.  
-    ![connect](https://cloud.githubusercontent.com/assets/9705611/6397589/0e2d6764-bde6-11e4-8ace-d87b8814a418.png)  
+  
+    ![connect](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/13.png)  
   
   * Now enter your BB credentials and Accept everything, and Done, you can now see your folders and files from sftp folder tree on the left side.  
   You can easily drag and drop files and folders from local to BeableBone.  
-    ![connected](https://cloud.githubusercontent.com/assets/9705611/6397634/60404080-bde6-11e4-97e7-f4cf40370798.png)  
+  
+    ![connected](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/14.png)  
   
   * If right clink on Ssh Terminals under BeagleBone Black Connection and click on launch terminal, a terminal tab will be opened. Now you can do anything without leave Eclipse IDE.  
-    ![terminal2](https://cloud.githubusercontent.com/assets/9705611/6397876/20df6efa-bde8-11e4-9c0a-f8a7e1b005ef.png)  
+  
+    ![terminal2](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/15.png)  
   
   * Next Step open a linux terminal in your host machine and generate rsa ssh-key, we need id to deploy and run binaries directly to the beaglebone, no need to manually copy files. 
   Type in a terminal `ssh-keygen`.  
@@ -215,7 +224,7 @@ Once it has downloaded proceed to extract and install them with the following co
   * Now move to Eclipse Again and open a terminal to the BeagleBone and make a direcory where we will deploy the binaries `mkdir ~/Test`.  
   Open project **Properties**, under **C/C++ Build** choose **Settings** -> on the other side click on **Build Steps** tab and look for **Post-build steps Command** and write: `scp testARM ubuntu@192.168.7.2:/home/ubuntu/Test`.  
   
-    ![deploy](https://cloud.githubusercontent.com/assets/9705611/6399344/0d353722-bdf2-11e4-9c30-6a8ae452a804.png)  
+    ![deploy](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/16.png)  
   
   * Click **OK** and will return to main screen, lets see if it works, click on **Build** and see if `ls ~/Test` on the terminal show the uploaded binary and run it.  
   
@@ -239,5 +248,7 @@ Once it has downloaded proceed to extract and install them with the following co
   * Now enter on **Debug Configurations** on Eclipse an double click on **C/C++ Remote Aplication**.  
   In **Debugger** tab **GDB debugger** put the path to **gdb-multiarch**: `/usr/bin/gdb-multiarch`.  
   And in **GDB command file** the path to the **.gdbinit** file: `/home/ubuntu/workspace/testaARM/.gdbinit`.  
-    ![debug](https://cloud.githubusercontent.com/assets/9705611/6400614/63b37e1c-bdfa-11e4-881e-125fc4044928.png)  
+  
+    ![debug](https://raw.githubusercontent.com/efargas/BeagleBoneBlack/master/Images/17.png)  
+  
   On **GDB server settings** tab can configure the port of gdbserver.  
